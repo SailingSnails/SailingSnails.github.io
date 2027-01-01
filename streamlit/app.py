@@ -25,7 +25,8 @@ review_URL = {
     2023: "https://docs.google.com/document/d/1Lp8e0cK20w1skw57uWFSe5gkgxcq_WRyIVKUViLO08c/edit?tab=t.0",
     2024: "https://docs.google.com/document/d/1PlCMWPXI8RFP3FU5QmjoMivZdmflKNWw6sUZKOcfaEE/edit?tab=t.0",
     2025: "https://docs.google.com/document/d/151p6Aup0qZki6hvL_E73D-XKB7jHAqBNW0_aKy_5m9w/edit?tab=t.0",
-    2026: "https://docs.google.com/document/d/1CSxTzEcx4Fgr6bF_h2g9BxJYFypmYPtv_Gc02-qe1ss/edit?tab=t.0"
+    2026: "https://docs.google.com/document/d/1CSxTzEcx4Fgr6bF_h2g9BxJYFypmYPtv_Gc02-qe1ss/edit?tab=t.0",
+    2027: "https://docs.google.com/document/d/1-HGsCf7mxSVyej9nJmuZqECbphgRM5CMkTjaock_FbE/edit?tab=t.0"
 }
 
 cast_URL = {
@@ -37,7 +38,8 @@ cast_URL = {
     2023: "https://x.com/playnmusical_Q/status/1681233081586552834",
     2024: "https://x.com/playnmusical_Q/status/1742747279763648953",
     2025: "https://x.com/playnmusical_Q/status/1875163614967202161",
-    2026: "https://x.com/playnmusical_Q/status/2008840197149168080"
+    2026: "https://x.com/playnmusical_Q/status/2008840197149168080",
+    2027: "https://x.com/playnmusical_Q/status/2138990957848891813"
 }
 
 nth_URL = "https://x.com/playnmusical_Q/status/1900853298317742414"
@@ -56,6 +58,7 @@ color_presets = {
     2024: ['#228B22', '#5DC35D', '#A4FBA6'],
     2025: ['#C5A059', '#DDBE7E', '#F2E2C2'],
     2026: ['#7F8C8D', '#BDC3C7', '#ECF0F1'],
+    2027: ['#4A4A8F', '#6C6CB0', '#B3B3DC']
 }
 red_themes = [2019, 2022, 2023, 'default']
 
